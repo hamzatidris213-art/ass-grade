@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    
+body{
+    font-family: Arial, sans-serif;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    }
+    .document1{
+        background-color: rgb(24, 23, 23);
+        border-radius: 15px 15px 0 0;
+        width: 300px;
+        height: 50px;
+
+    }
+    .document{
+        gap: 20px;
+        width: 300px;
+        height: 550px;
+        border-radius: 20px;
+        background-color: whitesmoke;
+        border: 5px solid royalblue;
+
+    }
+    #score{
+        margin-left: 30px;
+        border: none;
+        margin-top: 200px;
+        border-radius: 10px;
+        height: 30px;
+    }
+     button{
+        border: none;
+        background-color: royalblue;
+        margin-top: 200px;
+        border-radius: 10px;
+        height: 30px;
+        width: 75px;
+    }
+</style>
+<body>
+    <div class="document">
+    <div class="document1">
+        <input type="text" id="score" placeholder="Enter your score' ">
+    <button onclick="calculate()" id="btn">click</button>
+    <p id="result"></p>
+    </div>
+    </div>
+</body>
+</html>
+<script>
+let inputElement = document.getElementById('score')
+let buttonElement = document.getElementById('btn')
+
+
+function name(params) {
+      if (score >=70 && score <= 100) {
+          console.log(grade = "A");
+          
+      }
+}   console.log(score);
+
+</script>
